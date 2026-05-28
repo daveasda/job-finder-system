@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skill Trust Scanner</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <div class="brand-row">
+        <span class="brand-dot red"></span>
+        <span class="brand-dot orange"></span>
+      </div>
+
+      <h1>Skill Trust Scanner</h1>
+      <p class="subtitle">Analyze recent GitHub activity instantly.</p>
+
+      <button id="scan-github" type="button">Scan GitHub</button>
+
+      <div class="results" aria-live="polite">
+        <div class="result-row">
+          <span class="label">Trust Score</span>
+          <span id="score-display">--</span>
+        </div>
+        <div class="result-row">
+          <span class="label">Trend</span>
+          <span id="trend-display">--</span>
+        </div>
+      </div>
+
+      <div id="error-display" class="error-message" role="alert">
+        Open a GitHub profile tab and click Scan GitHub.
+      </div>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

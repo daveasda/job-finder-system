@@ -1,8 +1,11 @@
 {
-    "manifest_version": 3,
-    "name": "Skill Trust Scraper",
-    "version": "1.0",
-    "permissions": ["activeTab", "scripting"],
-    "host_permissions": ["http://localhost:8000/*"],
-    "action": { "default_popup": "popup.html" }
+  "manifest_version": 3,
+  "name": "Skill Trust Scraper",
+  "version": "1.0.0",
+  "description": "Scan GitHub activity and estimate skill trust scores.",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": ["http://localhost:8000/*"],
+  "action": {
+    "default_popup": "popup.html"
   }
+}

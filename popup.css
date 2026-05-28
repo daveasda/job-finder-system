@@ -1,0 +1,125 @@
+:root {
+  --mc-red: #eb001b;
+  --mc-orange: #f79e1b;
+  --mc-black: #141414;
+  --text-muted: #5c5c5c;
+  --surface: #ffffff;
+  --border: #ececec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(140deg, #fff7f7 0%, #fffaf3 50%, #ffffff 100%);
+  color: var(--mc-black);
+}
+
+.popup {
+  padding: 16px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.brand-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.brand-dot.red {
+  background: var(--mc-red);
+}
+
+.brand-dot.orange {
+  background: var(--mc-orange);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+#scan-github {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--mc-red), var(--mc-orange));
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  box-shadow: 0 6px 16px rgba(235, 0, 27, 0.24);
+}
+
+#scan-github:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(247, 158, 27, 0.28);
+}
+
+#scan-github:active {
+  transform: translateY(0);
+}
+
+.results {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 13px;
+  color: #2f2f2f;
+  min-height: 48px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.label {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+#score-display,
+#trend-display {
+  font-weight: 700;
+  color: var(--mc-black);
+}
+
+#trend-display.increasing {
+  color: #198754;
+}
+
+#trend-display.decreasing {
+  color: #dc3545;
+}
+
+.error-message {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #c62828;
+  min-height: 16px;
+}
